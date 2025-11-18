@@ -1,0 +1,216 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f9; /* Fundo cinza claro */
+    color: #333; /* Cor do texto principal */
+    scroll-behavior: smooth; /* Rolagem suave ao clicar nos links */
+}
+
+/* 2. CABEÇALHO (HEADER) */
+header {
+    background-color: #2c3e50; /* Azul escuro */
+    color: white;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky; /* Fixa o cabeçalho no topo */
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #3498db; /* Azul vibrante para o nome */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+/* Efeito Hover nos botões de navegação */
+nav a:hover {
+    background-color: #3498db; /* Azul vibrante */
+    color: #2c3e50;
+}
+
+/* 3. SEÇÕES PADRÃO */
+.secao-padrao {
+    padding: 60px 5%;
+    margin-bottom: 20px;
+    min-height: 50vh; /* Garante que a seção tenha altura */
+}
+
+h2 {
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #3498db;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* 4. SEÇÃO PRINCIPAL (HERO) */
+#hero {
+    background-color: #ecf0f1;
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+/* BOTÃO PRINCIPAL */
+.btn-principal {
+    display: inline-block;
+    background-color: #3498db; /* Azul vibrante */
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn-principal:hover {
+    background-color: #2980b9;
+    transform: translateY(-3px); /* Efeito sutil ao passar o mouse */
+}
+
+/* 5. SEÇÃO PROJETOS */
+#projetos {
+    background-color: #fff;
+}
+
+.container-projetos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.projeto-card {
+    background-color: #e7e5ec;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.projeto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(246, 243, 243, 0.858);
+}
+
+.projeto-card h3 {
+    color: #3498db;
+    margin-bottom: 10px;
+}
+
+.projeto-card a {
+    display: inline-block;
+    margin-top: 10px;
+    margin-right: 10px;
+    color: #2c3e50;
+    text-decoration: none;
+    border: 1px solid #2c3e50;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.projeto-card a:hover {
+    background-color: #2c3e50;
+    color: white;
+}
+
+/* 6. SEÇÃO CONTATO */
+#contato {
+    background-color: #2c3e50;
+    color: white;
+}
+
+#contato h2 {
+    color: white;
+    border-bottom-color: #3498db;
+}
+
+.contato-links a {
+    color: #3498db;
+    text-decoration: none;
+    font-size: 1.1rem;
+    margin-right: 20px;
+    transition: color 0.3s;
+}
+
+.contato-links a:hover {
+    color: #ecf0f1;
+}
+
+/* 7. RODAPÉ (FOOTER) */
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background-color: #333;
+    color: #ccc;
+    font-size: 0.9rem;
+}
+
+/* 8. MEDIA QUERIES (RESPONSIVIDADE) */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+        gap: 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    
+    nav a {
+        padding: 0.3rem 0.8rem;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .secao-padrao {
+        padding: 40px 5%;
+    }
+}
